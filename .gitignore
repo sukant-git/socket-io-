@@ -1,0 +1,23 @@
+.DS_Store
+*.pyc
+*.egg-info
+*.swp
+tags
+node_modules
+__pycache__
+# Node
+node_modules/
+.env
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Frappe
+*.log
+sites/*
+!.gitkeep
